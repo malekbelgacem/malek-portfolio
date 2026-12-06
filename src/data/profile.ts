@@ -15,7 +15,7 @@ export const profile = {
    * Profile photo. Put your picture in /public (for example public/profile.jpg)
    * and set this to 'profile.jpg'. While it is empty, an elegant monogram is shown.
    */
-  photo: '',
+ photo: 'me.png',
 } as const;
 
 /** CV file offered for each language (there is no German CV yet, so German visitors get the English one). */
