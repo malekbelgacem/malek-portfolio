@@ -1,0 +1,300 @@
+import type { Dictionary } from './types';
+
+export const de: Dictionary = {
+  meta: {
+    title: 'Malek Belgacem — Software Engineer | Full Stack & KI',
+    description:
+      'Portfolio von Malek Belgacem, Software Engineer aus Sousse (Tunesien): Backend-Entwicklung mit Java & Spring Boot, Full Stack (Angular, React), KI / Machine Learning und DevOps.',
+  },
+  skipToContent: 'Zum Hauptinhalt springen',
+  nav: {
+    home: 'Start',
+    about: 'Über mich',
+    skills: 'Skills',
+    projects: 'Projekte',
+    experience: 'Erfahrung',
+    education: 'Ausbildung',
+    contact: 'Kontakt',
+    downloadCv: 'Lebenslauf (EN)',
+    openMenu: 'Menü öffnen',
+    closeMenu: 'Menü schließen',
+    language: 'Sprache',
+    primary: 'Hauptnavigation',
+  },
+  hero: {
+    location: 'Software Engineer · Sousse, Tunesien',
+    title: 'Software Engineer | Full Stack & KI',
+    intro:
+      'Ich entwerfe und entwickle zuverlässige Backend-Services und Full-Stack-Anwendungen mit Java, Spring Boot, Angular und React – und bringe KI in echte Produkte, von Betrugserkennung mit Machine Learning bis zu intelligenten Chatbots.',
+    viewProjects: 'Meine Projekte',
+    downloadCv: 'Lebenslauf herunterladen (EN)',
+    contactMe: 'Kontakt aufnehmen',
+    photoAlt: 'Porträt von Malek Belgacem',
+    socialLabel: 'Online finden',
+    cards: [
+      { label: 'Backend', value: 'Java · Spring Boot' },
+      { label: 'KI', value: 'Machine Learning · GenAI' },
+      { label: 'DevOps', value: 'Docker · Kubernetes' },
+    ],
+    badge: { label: 'Ingenieurdiplom', value: 'Prädikat „Excellent“' },
+  },
+  about: {
+    title: 'Über mich',
+    subtitle: 'Ein Software Engineer, der komplexe Anforderungen gern in klare, verlässliche Systeme verwandelt.',
+    paragraphs: [
+      'Ich bin Software Engineer und habe die École Polytechnique Internationale (EPI) in Sousse mit dem Prädikat „Excellent“ abgeschlossen – nach einem Bachelor in Elektronik und eingebetteten Systemen. Dieser Weg führte mich von Mikrocontrollern und Sensoren bis zu verteilten Webplattformen.',
+      'Heute arbeite ich als Backend-Entwickler (Spring Boot) bei Matrixcel Business und entwickle dort MessageHub, eine Plattform, die Kundengespräche aus Gmail, Facebook, WhatsApp Web, eBay und weiteren Kanälen zentralisiert. Mein Schwerpunkt liegt auf Full-Stack- und Backend-Entwicklung (Java, Spring Boot, Angular, React.js), REST-API-Design, Integrationen von Drittplattformen und Chrome-Erweiterungen.',
+      'Außerdem habe ich Erfahrung mit KI-Lösungen – Machine Learning, generative KI und NLP – sowie mit DevOps (Docker, Kubernetes, CI/CD). Abends unterrichte ich bei Declitech Webentwicklung, Robotik und Spieleentwicklung.',
+      'Mein Ziel ist es, mich als Ingenieur weiterzuentwickeln, der in agilen Teams robuste, intelligente Anwendungen liefert: gründlich, selbstständig und ergebnisorientiert.',
+    ],
+    factsTitle: 'Auf einen Blick',
+    facts: [
+      { label: 'Standort', value: 'Sousse, Tunesien' },
+      { label: 'Aktuell', value: 'Backend-Entwickler bei Matrixcel Business' },
+      { label: 'Außerdem', value: 'Freiberuflicher Dozent bei Declitech' },
+      { label: 'Abschluss', value: 'Software Engineering, EPI – „Excellent“' },
+      { label: 'Sprachen', value: 'Französisch (verhandlungssicher) · Englisch (B2 – TOEIC)' },
+    ],
+    focusTitle: 'Meine Schwerpunkte',
+    focus: {
+      software: {
+        title: 'Software Engineering',
+        text: 'Schichten- und Microservice-Architekturen, sauberer Code und agile Lieferung mit Scrum.',
+      },
+      backend: {
+        title: 'Backend-Entwicklung',
+        text: 'Sichere REST-APIs mit Spring Boot, Spring Security, JWT, JPA und Hibernate.',
+      },
+      fullstack: {
+        title: 'Full-Stack-Entwicklung',
+        text: 'Angular- und React.js-Oberflächen, verbunden mit robusten Java-Backends.',
+      },
+      ai: {
+        title: 'Künstliche Intelligenz',
+        text: 'Generative KI und NLP, etwa ein Beratungs-Chatbot auf Basis von OpenAI.',
+      },
+      ml: {
+        title: 'Machine Learning',
+        text: 'XGBoost-Modelle, bereitgestellt über FastAPI, für Betrugsbewertung in Echtzeit.',
+      },
+    },
+  },
+  skills: {
+    title: 'Technische Skills',
+    subtitle: 'Die Sprachen, Frameworks und Tools, mit denen ich Software entwerfe, entwickle und ausliefere.',
+    coreLabel: 'Kern-Stack',
+    coreText: 'Meine tägliche Arbeitsgrundlage',
+    count: (n) => `${n} ${n === 1 ? 'Skill' : 'Skills'}`,
+    categories: {
+      backend: { title: 'Backend-Entwicklung', description: 'APIs, Sicherheit und Datenzugriff' },
+      frontend: { title: 'Frontend-Entwicklung', description: 'Moderne, responsive Oberflächen' },
+      languages: { title: 'Programmiersprachen', description: 'Sprachen, in denen ich programmiere' },
+      databases: { title: 'Datenbanken', description: 'Relationale und NoSQL-Speicher' },
+      ai: { title: 'KI & Machine Learning', description: 'Intelligente Funktionen und Modelle' },
+      devops: { title: 'DevOps & Tools', description: 'Bauen, ausliefern, überwachen, zusammenarbeiten' },
+      architecture: { title: 'Softwarearchitektur', description: 'Wie ich Anwendungen strukturiere' },
+      embedded: { title: 'Robotik & Embedded', description: 'Wo mein Weg als Ingenieur begann' },
+    },
+    terms: {
+      'REST APIs': 'REST-APIs',
+      'Generative AI': 'Generative KI',
+      'Natural Language Processing (NLP)': 'Verarbeitung natürlicher Sprache (NLP)',
+      'Layered Architecture': 'Schichtenarchitektur',
+      'Intelligent Robotics (Python)': 'Intelligente Robotik (Python)',
+      'Robotics Design (C++)': 'Robotik-Design (C++)',
+      'Chrome Extensions': 'Chrome-Erweiterungen',
+      'GSM Module': 'GSM-Modul',
+      Sensors: 'Sensoren',
+    },
+  },
+  projects: {
+    title: 'Projekte',
+    subtitle: 'Berufliche und akademische Arbeiten – von Multi-Plattform-Messaging bis zur KI-gestützten Betrugserkennung.',
+    filterLabel: 'Projekte filtern',
+    filters: { all: 'Alle', backend: 'Backend', ai: 'KI', web: 'Web', embedded: 'Embedded' },
+    featured: 'Highlight',
+    highlightsLabel: 'Wichtigste Beiträge',
+    techLabel: 'Technologien',
+    repo: 'GitHub-Repository',
+    demo: 'Live-Demo',
+    moreTitle: 'Mehr auf GitHub',
+    moreText: 'Entdecken Sie meine Repositories, Experimente und Codebeispiele.',
+    moreButton: 'Zu meinem GitHub',
+    items: {
+      messagehub: {
+        name: 'MessageHub',
+        context: 'Matrixcel Business · Backend-Entwickler',
+        status: 'Getestet und abgenommen – Vorbereitung auf den Produktivbetrieb',
+        description:
+          'Eine zentrale Messaging-Plattform, die Kundengespräche über API-Integrationen für Gmail, Facebook Pages, eBay und BOnline sowie über Chrome-Erweiterungen für WhatsApp Web, Facebook Messenger und Facebook Marketplace zusammenführt.',
+        highlights: [
+          'Gmail-Integration über die offizielle Gmail-REST-API und Google OAuth 2.0: Versand, vollständiger Erstimport und inkrementelle Synchronisation mit users.history.list',
+          'WhatsApp-Web-Import mit Zuordnung von LID-Kennungen zu Telefonnummern, Datenvalidierung und Duplikatvermeidung',
+          'Geschichtete Spring-Boot-Architektur mit Spring Data JPA, Hibernate und Microsoft SQL Server',
+          'Zeitgesteuerte Synchronisation mit Checkpoints, Fehlerbehandlung mit Wiederholungen und JUnit-Tests',
+        ],
+      },
+      novabank: {
+        name: 'NOVABANK',
+        context: 'iMaxeam (Log Système) · Abschlussprojekt',
+        description:
+          'Eine intelligente Plattform zur Erkennung von Bankbetrug und zur Überwachung von Finanztransaktionen, mit Full-Stack-Architektur und einem Machine-Learning-Microservice.',
+        highlights: [
+          'XGBoost-Modell über einen FastAPI-Microservice für die Betrugsrisikobewertung in Echtzeit',
+          'REST-APIs, abgesichert mit Spring Security, JWT und Hibernate',
+          'CI/CD mit Jenkins, Docker und Kubernetes; Monitoring mit Prometheus und Grafana',
+        ],
+      },
+      guideapp: {
+        name: 'GuideApp',
+        context: 'Educom-Agency · Praktikant Full-Stack-Entwicklung',
+        description:
+          'Eine Webplattform zur Berufs- und Studienorientierung für Oberstufenschüler, die einen Persönlichkeitstest mit einem KI-Chatbot für passende Empfehlungen verbindet.',
+        highlights: [
+          'MBTI-Persönlichkeitstest für eine individuelle Orientierung',
+          'Intelligenter Chatbot auf Basis der OpenAI-API',
+          'REST-APIs zwischen React.js-Frontend und Spring-Boot-Backend',
+        ],
+      },
+      ecommerce: {
+        name: 'E-Commerce-Plattform',
+        context: 'NANOSOFT · Praktikant Webentwicklung',
+        description: 'Eine responsive E-Commerce-Plattform, inspiriert von großen Online-Händlern.',
+        highlights: [
+          'Navigation, Produktanzeige und Warenkorb',
+          'Entwicklung, Tests und Optimierung der User Experience',
+        ],
+      },
+      mri: {
+        name: 'Überwachungssystem für MRT-Geräte',
+        context: 'Centre IRM Sousse · Praktikant Embedded Systems',
+        description:
+          'Ein eingebettetes System zur Überwachung und vorbeugenden Wartung von MRT-Geräten mit Temperatur- und Wasserstandssensoren.',
+        highlights: [
+          'Automatische GSM-Alarme, die Techniker bei Störungen benachrichtigen',
+          'Entwurf, Entwicklung, Tests und Validierung mit ESP32 und Arduino',
+        ],
+      },
+    },
+  },
+  experience: {
+    title: 'Erfahrung',
+    subtitle: 'Wo ich Software entwickelt, ausgeliefert und unterrichtet habe.',
+    present: 'Heute',
+    current: 'Aktuell',
+    techLabel: 'Technologien',
+    items: {
+      matrixcel: {
+        role: 'Backend-Entwickler (Spring Boot)',
+        location: 'Vor Ort',
+        points: [
+          'Entwurf und Entwicklung von Backend-Services in Java und Spring Boot für Geschäftsanwendungen, darunter die Plattform MessageHub.',
+          'Entwicklung von Messaging-Integrationen für Gmail (Gmail-REST-API, Google OAuth 2.0), Facebook Pages, eBay und BOnline sowie des Imports über Chrome-Erweiterungen für WhatsApp Web, Messenger und Marketplace.',
+        ],
+      },
+      declitech: {
+        role: 'Dozent (freiberuflich)',
+        location: 'Abendkurse',
+        points: [
+          'Unterricht in Webentwicklung für Lernende unterschiedlicher Niveaus.',
+          'Unterricht in intelligenter Robotik mit Python.',
+          'Unterricht in Robotik-Design mit C++.',
+          'Unterricht in Spieleentwicklung mit JavaScript.',
+        ],
+      },
+      imaxeam: {
+        role: 'Praktikant Software Engineering (Abschlussprojekt)',
+        location: 'Sousse, Tunesien',
+        points: [
+          'Entwurf und Entwicklung von NOVABANK, einer intelligenten Plattform zur Erkennung von Bankbetrug und zur Überwachung von Finanztransaktionen.',
+          'Aufbau einer Full-Stack-Architektur mit Java, Spring Boot, Angular und PostgreSQL.',
+          'Integration eines Machine-Learning-Modells (XGBoost) über einen FastAPI-Microservice für die Betrugsrisikobewertung in Echtzeit.',
+          'Entwurf und Absicherung von REST-APIs mit Spring Security, JWT und Hibernate.',
+          'Einrichtung einer CI/CD-Pipeline (Jenkins, Docker, Kubernetes) und Anwendungs-Monitoring mit Prometheus und Grafana.',
+          'Arbeit in einem agilen Scrum-Team.',
+        ],
+      },
+      educom: {
+        role: 'Praktikant Full-Stack-Entwicklung',
+        location: 'Laouina, Tunis',
+        points: [
+          'Entwurf und Entwicklung von GuideApp, einer Webplattform zur Berufsorientierung für Oberstufenschüler.',
+          'Integration eines MBTI-Persönlichkeitstests für eine individuelle Orientierung.',
+          'Entwicklung eines intelligenten Chatbots mit der OpenAI-API für passende Empfehlungen.',
+          'Entwurf und Integration von REST-APIs zwischen Frontend und Backend in einem agilen Umfeld.',
+        ],
+      },
+      nanosoft: {
+        role: 'Praktikant Webentwicklung',
+        location: 'Sahloul, Sousse',
+        points: [
+          'Entwicklung einer responsiven E-Commerce-Plattform nach dem Vorbild großer Online-Händler.',
+          'Umsetzung von Navigation, Produktanzeige und Warenkorb.',
+          'Mitarbeit an Entwicklung, Tests und Optimierung der User Experience.',
+        ],
+      },
+      irm: {
+        role: 'Praktikant Embedded Systems',
+        location: 'Sahloul, Sousse',
+        points: [
+          'Entwicklung eines eingebetteten Systems zur Überwachung und vorbeugenden Wartung von MRT-Geräten.',
+          'Umsetzung eines automatischen GSM-Alarmsystems zur Benachrichtigung der Techniker bei Störungen.',
+          'Mitarbeit an Entwurf, Entwicklung, Tests und Validierung.',
+        ],
+      },
+    },
+  },
+  education: {
+    title: 'Ausbildung & Zertifikate',
+    subtitle: 'Die akademische Grundlage meiner Arbeit und meine Zertifizierungen.',
+    degreesTitle: 'Ausbildung',
+    certificationsTitle: 'Zertifikate',
+    honorsLabel: 'Prädikat',
+    degrees: {
+      engineering: {
+        degree: 'Staatliches Ingenieurdiplom in Software Engineering',
+        school: 'École Polytechnique Internationale (EPI), Sousse',
+        honors: 'Excellent',
+      },
+      bachelor: {
+        degree: 'Staatlicher Bachelor in Elektronik und eingebetteten Systemen',
+        school: 'ISIMM, Monastir',
+        honors: 'Sehr gut',
+      },
+    },
+  },
+  contact: {
+    title: 'Kontakt',
+    subtitle: 'Sie haben ein Projekt, eine Stelle oder eine Frage? Ich freue mich auf Ihre Nachricht.',
+    cta: 'Lassen Sie uns gemeinsam etwas Großartiges bauen!',
+    ctaText: 'Schreiben Sie mir über das Formular oder direkt per E-Mail, auf LinkedIn oder auf GitHub.',
+    emailLabel: 'E-Mail',
+    linkedinLabel: 'LinkedIn',
+    githubLabel: 'GitHub',
+    locationLabel: 'Standort',
+    locationValue: 'Sousse, Tunesien',
+    copy: 'E-Mail-Adresse kopieren',
+    copied: 'Kopiert!',
+    form: {
+      title: 'Nachricht senden',
+      name: 'Name',
+      email: 'E-Mail',
+      subject: 'Betreff',
+      message: 'Nachricht',
+      namePlaceholder: 'Ihr Name',
+      emailPlaceholder: 'sie@beispiel.de',
+      subjectPlaceholder: 'Worum geht es?',
+      messagePlaceholder: 'Erzählen Sie mir von Ihrem Projekt oder Ihrer Stelle…',
+      submit: 'Nachricht senden',
+      required: 'Dieses Feld ist erforderlich.',
+      invalidEmail: 'Bitte geben Sie eine gültige E-Mail-Adresse ein.',
+      opened: 'Ihr E-Mail-Programm sollte sich jetzt mit der vorbereiteten Nachricht geöffnet haben.',
+      note: 'Beim Senden öffnet sich Ihr E-Mail-Programm mit der vorausgefüllten Nachricht.',
+    },
+  },
+  footer: {
+    rights: 'Alle Rechte vorbehalten.',
+    backToTop: 'Nach oben',
+    tagline: 'Software Engineer · Full Stack & KI',
+  },
+};
